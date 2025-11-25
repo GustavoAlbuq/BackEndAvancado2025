@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS professor (
+    id_professor BIGINT NOT NULL AUTO_INCREMENT,
+    nome VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    cpf VARCHAR(11) NOT NULL UNIQUE,
+
+    PRIMARY KEY (id_professor)
+);
